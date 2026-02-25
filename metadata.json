@@ -1,0 +1,5 @@
+{
+  "name": "Rumont Gestão de Cobranças",
+  "description": "Aplicativo para gestão de cobranças com sistema de autenticação, configurações de usuário, gestão de cobradores, negociações de dívidas, comissões e agendamento de visitas.",
+  "requestFramePermissions": []
+}
